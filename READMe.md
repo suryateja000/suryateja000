@@ -1,8 +1,7 @@
-# 👋 Welcome to Surya Teja Github Profile
+# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, Welcome to my Github page!
 
-## 🚀 The Mission
 
-I engineer scalable digital ecosystems. My focus is bridging the gap between **Full Stack Architecture** and **Generative AI** to build tools that solve complex real-world problems.
+I'm Surya teja, My focus is bridging the gap between **Full Stack Architecture** and **Generative AI** to build tools that solve complex real-world problems.
 
 Discover the core pillars of my engineering workflow:
 
@@ -17,7 +16,7 @@ Discover the core pillars of my engineering workflow:
 ## 🛠️ The Tech Ecosystem
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,python,pytorch,tensorflow,docker,git,figma,blender&perline=15&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,mongodb,python,tensorflow,docker,git,figma,blender&perline=15&theme=dark" />
 </p>
 
 ## Connect With Me 🫂
