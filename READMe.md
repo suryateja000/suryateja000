@@ -1,7 +1,7 @@
-# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, Welcome to my Github page!
+# Hi there <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Surya teja
 
 
-I'm Surya teja, My focus is bridging the gap between **Full Stack Architecture** and **Generative AI** to build tools that solve complex real-world problems.
+My focus is bridging the gap between **Full Stack Architecture** and **Generative AI** to build tools that solve complex real-world problems.
 
 Discover the core pillars of my engineering workflow:
 
